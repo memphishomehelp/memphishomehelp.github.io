@@ -56,6 +56,11 @@ a.card{display:block;cursor:pointer}.card .imgwrap{position:relative;overflow:hi
 .gallery span{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 13px;background:linear-gradient(transparent,rgba(7,28,48,.92));color:#fff;font-weight:800;font-size:15.5px}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:26px 0}.duo img{margin:0;height:230px;width:100%;object-fit:cover}
 @media(max-width:700px){.duo{grid-template-columns:1fr}}
+.works{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;margin:26px 0}
+.works figure{margin:0;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 14px 30px rgba(10,46,78,.12)}
+.works img{height:190px;width:100%;object-fit:cover;margin:0;border-radius:0;box-shadow:none}
+.works figcaption{padding:16px 18px}.works figcaption b{display:block;color:#0a2e4e;font-size:16.5px;margin-bottom:5px}
+.works figcaption span{color:#51687d;font-size:14.5px;line-height:1.55}
 .band{background:linear-gradient(120deg,#0a2e4e,#0b6e7a);color:#fff}
 .band h2{color:#fff}.band .sub{color:#cfe3f2}.band .kicker{color:#ffd25e}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px}
@@ -117,7 +122,7 @@ footer{background:#071c30;color:#b9cfdf}
 </div></section>
 <div class="layout"><article class="article">
 <h2>Plumber help for Memphis homes</h2><p>A leaking pipe or clogged drain can turn into expensive water damage within hours. Memphis Home Help connects you with independent local plumbers for repairs, installations and urgent plumbing problems across Memphis, TN.</p>
-<img src="/assets/plumber.jpg" alt="Plumber in Memphis, TN">
+<div class="works"><figure><img src="/assets/plumber.jpg" alt="Leak and pipe repair in Memphis, TN" loading="lazy"><figcaption><b>Leak and pipe repair</b><span>Fixing leaking pipes and fittings under sinks before small drips become water damage.</span></figcaption></figure><figure><img src="/assets/plumber2.jpg" alt="Water heater installation in Memphis, TN" loading="lazy"><figcaption><b>Water heater installation</b><span>Repair or replacement of water heaters so hot water is back the same day when possible.</span></figcaption></figure><figure><img src="/assets/plumber3.jpg" alt="Drain clearing in Memphis, TN" loading="lazy"><figcaption><b>Drain clearing</b><span>Clearing clogged kitchen and bathroom drains with professional drain tools.</span></figcaption></figure></div>
 <h2>Common plumber jobs we connect you for</h2><ul><li>Leak detection and pipe repair</li><li>Clogged drains and sewer lines</li><li>Water heater repair and replacement</li><li>Toilet, faucet and fixture repair</li><li>Burst pipe emergency help</li><li>Bathroom and kitchen plumbing</li></ul>
 <h2>How it works</h2><p>Send your ZIP code, a short description of the problem, and your best callback number. We connect you with an independent local provider who serves your area. Ask for the full price, license and warranty details before any work begins, and only pay the provider you choose to hire.</p>
 <h2>Areas covered</h2><p>Memphis and nearby suburbs: Midtown, East Memphis, Downtown Memphis, Germantown, Cordova, Bartlett, Collierville, Whitehaven, Frayser, Raleigh, Hickory Hill, Millington. Coverage is confirmed by ZIP code.</p>
