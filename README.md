@@ -1,21 +1,21 @@
 # Memphis Home Help
 
-Free home-service connection website for Memphis, Tennessee, USA.
-Live site: https://memphishomehelp.github.io/
+🌐 **Live website:** https://memphishomehelp.github.io/
 
-## What it does
-Connects Memphis homeowners with independent local providers for:
-- Pest control — https://memphishomehelp.github.io/pest-control-memphis/
-- Plumbing — https://memphishomehelp.github.io/plumber-memphis/
-- HVAC repair — https://memphishomehelp.github.io/hvac-repair-memphis/
-- Water damage restoration — https://memphishomehelp.github.io/water-damage-memphis/
+Memphis Home Help connects homeowners in **Memphis, Tennessee, USA** with independent local providers for:
 
-Memphis Home Help is a referral/connection service, not a contractor.
-No fake reviews, addresses or ratings are published.
+- 🐜 [Pest Control in Memphis, TN](https://memphishomehelp.github.io/pest-control-memphis/)
+- 🔧 [Plumber in Memphis, TN](https://memphishomehelp.github.io/plumber-memphis/)
+- ❄️ [HVAC Repair in Memphis, TN](https://memphishomehelp.github.io/hvac-repair-memphis/)
+- 💧 [Water Damage Restoration in Memphis, TN](https://memphishomehelp.github.io/water-damage-memphis/)
 
-## Pages
-Homepage, 4 service pages, About, Privacy Policy, Terms, sitemap.xml, robots.txt.
-Full SEO: unique titles/descriptions, canonical URLs, Open Graph, Service + FAQ schema, mobile-first design, sticky mobile request button.
+## About
+An honest connection service — not a contractor. No fake reviews, no fake addresses.
+Requesting a connection is free for homeowners; the price is agreed with the provider before work begins.
+Areas covered include Midtown, East Memphis, Germantown, Cordova, Bartlett, Collierville and more.
 
-## Contact
-mushtaq.ahmed3262150@gmail.com
+## Keywords
+memphis tn, pest control memphis, plumber memphis, hvac repair memphis, ac repair memphis,
+water damage memphis, home services memphis, local pros memphis tennessee
+
+#Memphis #MemphisTN #PestControl #Plumber #HVAC #WaterDamage #HomeServices #Tennessee
