@@ -1,0 +1,18 @@
+# Memphis Home Help
+
+> Memphis Home Help is a free connection service that helps Memphis, Tennessee homeowners reach independent local providers for pest control, plumbing, HVAC repair and water damage cleanup. It is not a contractor; the provider who contacts the homeowner is an independent business. Requesting a connection is free for homeowners.
+
+## Services
+- [Pest Control in Memphis](https://memphishomehelp.github.io/pest-control-memphis/): ants, roaches, bed bugs, spiders, indoor and outdoor treatment.
+- [Plumber in Memphis](https://memphishomehelp.github.io/plumber-memphis/): leaks, clogged drains, water heaters, pipe repair.
+- [HVAC Repair in Memphis](https://memphishomehelp.github.io/hvac-repair-memphis/): air conditioning and heating repair and service.
+- [Water Damage Cleanup in Memphis](https://memphishomehelp.github.io/water-damage-memphis/): water extraction, drying and cleanup after leaks and floods.
+
+## Areas covered
+Memphis, Midtown, East Memphis, Downtown Memphis, Germantown, Cordova, Bartlett, Collierville, Whitehaven, Frayser, Raleigh, Hickory Hill and Millington, Tennessee. Coverage is confirmed by ZIP code.
+
+## Company
+- [About](https://memphishomehelp.github.io/about/)
+- [Privacy Policy](https://memphishomehelp.github.io/privacy/)
+- [Terms of Service](https://memphishomehelp.github.io/terms/)
+- Contact: mushtaq.ahmed3262150@gmail.com
