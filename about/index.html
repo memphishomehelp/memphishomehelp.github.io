@@ -12,12 +12,12 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);box-sha
 .nav{max-width:1180px;margin:auto;display:flex;align-items:center;gap:26px;padding:14px 20px}
 .logo{display:flex;align-items:center;gap:11px;font-weight:800;font-size:21px;color:#0a2e4e;line-height:1.1}
 .logo small{display:block;font-size:11px;font-weight:600;color:#0b7a8a;letter-spacing:1.6px;text-transform:uppercase}
-.logo .mark{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#0a2e4e,#0b7a8a);display:flex;align-items:center;justify-content:center;font-size:23px;box-shadow:0 8px 18px rgba(11,122,138,.35)}
+.logo .markimg{width:64px;height:40px;object-fit:contain}.logo img.full{height:66px;width:auto;object-fit:contain}.foot .logo img.full{height:96px;background:#fff;border-radius:14px;padding:6px}
 .menu{display:flex;gap:22px;margin-left:auto;font-weight:600;font-size:15.5px;color:#27455f}
 .menu a:hover{color:#0b7a8a}
 .cta{background:#ffb703;color:#231a00;font-weight:800;padding:12px 22px;border-radius:999px;box-shadow:0 10px 22px rgba(255,183,3,.4);white-space:nowrap}
 .cta:hover{background:#ffc233}
-.hero{background:linear-gradient(115deg,rgba(7,28,48,.94) 30%,rgba(11,90,105,.82)),url('/assets/plumber.jpg') center/cover;color:#fff}
+.hero{background:linear-gradient(115deg,rgba(7,28,48,.94) 30%,rgba(11,90,105,.82)),url('/assets/hero.jpg') center/cover;color:#fff}
 .hero-in{max-width:1180px;margin:auto;padding:84px 20px 78px;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
 .badge{display:inline-block;background:rgba(255,183,3,.16);border:1px solid rgba(255,183,3,.55);color:#ffd25e;font-weight:700;font-size:13px;letter-spacing:1.4px;text-transform:uppercase;padding:7px 15px;border-radius:999px}
 .hero h1{font-size:52px;line-height:1.08;margin:20px 0 16px;letter-spacing:-.5px}
@@ -48,6 +48,14 @@ h2{font-size:38px;color:#0a2e4e;text-align:center;margin:10px 0 12px;letter-spac
 .card h3{margin:0 0 9px;font-size:21px;color:#0a2e4e}
 .card p{color:#51687d;margin:0 0 16px;font-size:15.5px}
 .card a.more{font-weight:800;color:#0b7a8a}
+a.card{display:block;cursor:pointer}.card .imgwrap{position:relative;overflow:hidden}.card .imgwrap img{transition:transform .35s}.card:hover .imgwrap img{transform:scale(1.07)}
+.card .tag{position:absolute;left:16px;bottom:16px;background:rgba(7,28,48,.88);color:#fff;font-weight:800;font-size:13px;padding:8px 14px;border-radius:999px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.gallery a{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 14px 30px rgba(10,46,78,.14);display:block}
+.gallery img{height:210px;width:100%;object-fit:cover;transition:transform .35s}.gallery a:hover img{transform:scale(1.07)}
+.gallery span{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 13px;background:linear-gradient(transparent,rgba(7,28,48,.92));color:#fff;font-weight:800;font-size:15.5px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:26px 0}.duo img{margin:0;height:230px;width:100%;object-fit:cover}
+@media(max-width:700px){.duo{grid-template-columns:1fr}}
 .band{background:linear-gradient(120deg,#0a2e4e,#0b6e7a);color:#fff}
 .band h2{color:#fff}.band .sub{color:#cfe3f2}.band .kicker{color:#ffd25e}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px}
@@ -98,12 +106,12 @@ footer{background:#071c30;color:#b9cfdf}
 .sticky-cta{display:block;position:fixed;left:14px;right:14px;bottom:14px;z-index:60;background:#ffb703;color:#231a00;text-align:center;font-weight:800;font-size:17px;padding:16px;border-radius:999px;box-shadow:0 16px 36px rgba(0,0,0,.35)}body{padding-bottom:76px}}
 </style></head><body><div class="topbar">🏠 Serving <b>Memphis, Tennessee</b> &amp; nearby suburbs · Free to request · Independent local providers</div>
 <header><div class="nav">
-<a class="logo" href="/"><span class="mark">🏠</span><span>Memphis Home Help<small>Pest · Plumbing · HVAC · Water</small></span></a>
+<a class="logo" href="/"><img class="full" src="/assets/logo.png" alt="Memphis Home Help logo"></a>
 <nav class="menu"><a href="/#services">Services</a><a href="/#how">How It Works</a><a href="/#areas">Areas</a><a href="/#faq">FAQ</a><a href="/about/">About</a></nav>
 <a class="cta" href="mailto:mushtaq.ahmed3262150@gmail.com?subject=Home%20service%20request%20-%20Memphis%20TN">Request Help</a>
 </div></header><section class="page-hero" style="--img:url('/assets/water.jpg')"><div class="page-hero-in"><div class="crumb"><a href="/">Home</a> › About Memphis Home Help</div><h1>About Memphis Home Help</h1><p>Memphis Home Help connects Memphis, TN homeowners with independent local pest control, plumbing, HVAC and water damage providers.</p></div></section>
 <div class="layout" style="grid-template-columns:1fr"><article class="article"><p>Memphis Home Help is a home service connection website built for Memphis, Tennessee and its nearby suburbs.</p><p>We are not a contractor and we do not employ technicians. When you request help, we connect you with an independent local provider who serves your area. That provider gives you their own price, and you decide whether to hire them.</p><p>We never publish fake reviews, fake ratings or fake addresses. Before hiring any provider, ask for their license, insurance, full written price and warranty details.</p><p>Questions? Email us at <a href="mailto:mushtaq.ahmed3262150@gmail.com">mushtaq.ahmed3262150@gmail.com</a>.</p></article></div><footer><div class="foot">
-<div><a class="logo" href="/"><span class="mark">🏠</span><span>Memphis Home Help<small>Pest · Plumbing · HVAC · Water</small></span></a>
+<div><a class="logo" href="/"><img class="full" src="/assets/logo.png" alt="Memphis Home Help logo"></a>
 <p>Memphis Home Help connects Memphis homeowners with independent local home service providers. We are a connection service, not a contractor, and we never publish fake reviews or fake addresses.</p></div>
 <div><h4>Our Services</h4><a href="/pest-control-memphis/">Pest Control in Memphis, TN</a><a href="/plumber-memphis/">Plumber in Memphis, TN</a><a href="/hvac-repair-memphis/">HVAC Repair in Memphis, TN</a><a href="/water-damage-memphis/">Water Damage Restoration in Memphis, TN</a></div>
 <div><h4>Company</h4><a href="/about/">About Us</a><a href="/#how">How It Works</a><a href="/#areas">Areas We Cover</a><a href="/#faq">Common Questions</a></div>
